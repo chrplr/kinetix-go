@@ -21,7 +21,7 @@ self-contained binary that needs no asset files at run time.
 | Start  | Space / Enter | A |
 | Quit   | Esc | Start |
 
-Gamepad support is native-only; the in-browser build is keyboard-only.
+The gamepad works in the browser too: press one of its buttons once so the browser makes it available to the page. In the browser, Esc and Start don't quit; close the tab instead.
 
 The picture below shows which key each action uses. They're all arrow keys, `Space` and `Enter`, which sit in the same place on every keyboard layout.
 
@@ -106,9 +106,9 @@ To build and run it locally:
    git checkout go.mod go.sum
    ```
 
-In the browser the game is **keyboard-only** (no gamepad on js yet). Audio works,
-but SDL's Web Audio backend only resumes on your first keypress, so the title music
-stays silent until the game starts.
+In the browser both the keyboard and a gamepad work (press a gamepad button once so
+the browser makes it available). Audio works, but SDL's Web Audio backend only
+resumes on your first keypress, so the title music stays silent until the game starts.
 
 ## Ebitengine vs. go-sdl3 + pgzgo
 
