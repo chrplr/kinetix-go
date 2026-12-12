@@ -79,7 +79,7 @@ To build and run it locally:
 1. **Get the fork**, as a sibling of this repo (one directory up):
 
    ```sh
-   git clone -b v0.1.5 https://github.com/chrplr/go-sdl3-wasm ../go-sdl3-wasm
+   git clone -b v0.1.6 https://github.com/chrplr/go-sdl3-wasm ../go-sdl3-wasm
    ```
 
 2. **Point the build at the fork.** From this repo's directory:
