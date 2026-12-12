@@ -79,13 +79,14 @@ To build and run it locally:
 1. **Get the fork**, as a sibling of this repo (one directory up):
 
    ```sh
-   git clone -b wasm-render-fixes https://github.com/chrplr/go-sdl3-wasm ../go-sdl3-wasm
+   git clone -b v0.1.5 https://github.com/chrplr/go-sdl3-wasm ../go-sdl3-wasm
    ```
 
 2. **Point the build at the fork.** From this repo's directory:
 
    ```sh
    go mod edit -replace github.com/Zyko0/go-sdl3=../go-sdl3-wasm
+   go mod tidy   # the fork needs newer dependencies (purego, x/sys) than go.mod lists
    ```
 
    (This is a local-only change — do not commit it. Step 4 undoes it.)
@@ -102,7 +103,7 @@ To build and run it locally:
    go-sdl3:
 
    ```sh
-   go mod edit -dropreplace github.com/Zyko0/go-sdl3
+   git checkout go.mod go.sum
    ```
 
 In the browser the game is **keyboard-only** (no gamepad on js yet). Audio works,
