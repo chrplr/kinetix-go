@@ -14,12 +14,14 @@ self-contained binary that needs no asset files at run time.
 
 ## Controls
 
-| Action | Keyboard | Gamepad |
-|--------|----------|---------|
-| Move bat | Left / Right | D-pad or left stick |
-| Launch / fire | Space or Enter | A |
-| Start  | Space / Enter | A |
-| Quit   | Esc | Start |
+| Action | Keyboard | Gamepad | Phone or tablet |
+|--------|----------|---------|-----------------|
+| Move bat | Left / Right | D-pad or left stick | On-screen pad |
+| Launch / fire | Space or Enter | A | On-screen Fire button |
+| Start  | Space / Enter | A | Fire button |
+| Quit   | Esc | Start | — |
+
+On a phone or tablet, the browser version shows its controls below the game, or on each side of it when the device is held sideways.
 
 The gamepad works in the browser too: press one of its buttons once so the browser makes it available to the page. In the browser, Esc and Start don't quit; close the tab instead.
 

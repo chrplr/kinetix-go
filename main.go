@@ -8,6 +8,7 @@ import (
 	"flag"
 	"fmt"
 
+	"github.com/Zyko0/go-sdl3/sdl"
 	"github.com/chrplr/pgzgo"
 )
 
@@ -100,6 +101,13 @@ func main() {
 		Height: Height,
 		Images: imagesFS,
 		Audio:  audioFS,
+		// Shown on phones and tablets, in the browser build only.
+		Touch: &pgzgo.TouchControls{
+			Left: sdl.SCANCODE_LEFT, Right: sdl.SCANCODE_RIGHT,
+			Buttons: []pgzgo.TouchButton{
+				{Label: "Fire", Key: sdl.SCANCODE_SPACE},
+			},
+		},
 	})
 	if err != nil {
 		panic(err)
